@@ -1740,3 +1740,873 @@ select distinct
 [0m11:20:38.858427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3AEAF81C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3AFB841C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3AEB8A470>]}
 [0m11:20:38.858427 [debug] [MainThread]: Flushing usage events
 [0m11:20:39.459493 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:34:38.304360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000200691581F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006B1BD450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006B1BD270>]}
+
+
+============================== 11:34:38.349259 | 40b19506-e725-4fc6-b1e8-78a6c03d3070 ==============================
+[0m11:34:38.349259 [info ] [MainThread]: Running with dbt=1.11.4
+[0m11:34:38.349259 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment', 'use_colors': 'True', 'invocation_command': 'dbt run --select int_pipdrive__funnel_events rep_sales_funnel_monthly', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment\\logs'}
+[0m11:34:39.231015 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000200672F0F40>]}
+[0m11:34:39.333341 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006A947A60>]}
+[0m11:34:39.336983 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m11:34:39.908225 [debug] [MainThread]: checksum: 092b177ba87eb6bb3c55954c38aa57900eebac336561eb9ee32218428aa81d43, vars: {}, profile: , target: , version: 1.11.4
+[0m11:34:40.373175 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m11:34:40.375171 [debug] [MainThread]: Partial parsing: updated file: enpal_assessment_project://models\intermediate\pipedrive\int_pipedrive__funnel_events.sql
+[0m11:34:40.958321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006AF339A0>]}
+[0m11:34:41.130078 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:34:41.155629 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:34:41.386877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006B282290>]}
+[0m11:34:41.388877 [info ] [MainThread]: Found 8 models, 1 seed, 6 sources, 464 macros
+[0m11:34:41.390880 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006B4070D0>]}
+[0m11:34:41.396876 [warn ] [MainThread]: The selection criterion 'int_pipdrive__funnel_events' does not match any enabled nodes
+[0m11:34:41.399882 [info ] [MainThread]: 
+[0m11:34:41.400878 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:34:41.401878 [info ] [MainThread]: 
+[0m11:34:41.402890 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m11:34:41.406882 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres'
+[0m11:34:41.748152 [debug] [ThreadPool]: Using postgres connection "list_postgres"
+[0m11:34:41.749151 [debug] [ThreadPool]: On list_postgres: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:34:41.750156 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:34:42.192255 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.442 seconds
+[0m11:34:42.194273 [debug] [ThreadPool]: On list_postgres: Close
+[0m11:34:42.206803 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres_public_pipedrive_analytics'
+[0m11:34:42.217810 [debug] [ThreadPool]: Using postgres connection "list_postgres_public_pipedrive_analytics"
+[0m11:34:42.218809 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public_pipedrive_analytics"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_pipedrive_analytics'
+  
+[0m11:34:42.220817 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:34:42.250377 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.030 seconds
+[0m11:34:42.254377 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: ROLLBACK
+[0m11:34:42.256378 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: Close
+[0m11:34:42.258375 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_postgres_public_pipedrive_analytics, now list_postgres_public)
+[0m11:34:42.269383 [debug] [ThreadPool]: Using postgres connection "list_postgres_public"
+[0m11:34:42.270388 [debug] [ThreadPool]: On list_postgres_public: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m11:34:42.271385 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:34:42.500331 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.234 seconds
+[0m11:34:42.500331 [debug] [ThreadPool]: On list_postgres_public: ROLLBACK
+[0m11:34:42.510345 [debug] [ThreadPool]: On list_postgres_public: Close
+[0m11:34:42.520686 [debug] [MainThread]: Using postgres connection "master"
+[0m11:34:42.520686 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m11:34:42.520686 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:34:42.566213 [debug] [MainThread]: SQL status: SELECT 0 in 0.044 seconds
+[0m11:34:42.568211 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006A9449A0>]}
+[0m11:34:42.569211 [debug] [MainThread]: On master: ROLLBACK
+[0m11:34:42.571327 [debug] [MainThread]: On master: COMMIT
+[0m11:34:42.572517 [debug] [MainThread]: Using postgres connection "master"
+[0m11:34:42.573324 [debug] [MainThread]: On master: COMMIT
+[0m11:34:42.576323 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m11:34:42.577887 [debug] [MainThread]: On master: Close
+[0m11:34:42.588705 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:34:42.589704 [info ] [Thread-1 (]: 1 of 1 START sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [RUN]
+[0m11:34:42.591704 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.enpal_assessment_project.rep_sales_funnel_monthly'
+[0m11:34:42.593870 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:34:42.607980 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:42.626220 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:34:42.692775 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:42.694770 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:42.695768 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+
+  
+    
+
+  create  table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with events as (
+
+    select *
+    from "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events"
+
+),
+
+monthly as (
+
+    select
+        date_trunc('month', entered_at)::date as month,
+        'deals_entered_funnel_step' as kpi_name,
+        funnel_step,
+        count(distinct deal_id) as deals_count
+    from events
+    group by 1,2,3
+
+)
+
+select *
+from monthly
+order by month, funnel_step
+  );
+  
+[0m11:34:42.696769 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:34:43.158662 [debug] [Thread-1 (]: SQL status: SELECT 128 in 0.462 seconds
+[0m11:34:43.176719 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:43.177728 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+alter table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly" rename to "rep_sales_funnel_monthly__dbt_backup"
+[0m11:34:43.217229 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.039 seconds
+[0m11:34:43.224225 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:43.225225 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+alter table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp" rename to "rep_sales_funnel_monthly"
+[0m11:34:43.227225 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:34:43.252225 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m11:34:43.253227 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:43.253227 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m11:34:43.264696 [debug] [Thread-1 (]: SQL status: COMMIT in 0.010 seconds
+[0m11:34:43.277694 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup"
+[0m11:34:43.282859 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:34:43.282859 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+drop table if exists "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup" cascade
+[0m11:34:43.823151 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.534 seconds
+[0m11:34:43.830149 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: Close
+[0m11:34:43.836153 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '40b19506-e725-4fc6-b1e8-78a6c03d3070', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006CCDB310>]}
+[0m11:34:43.838150 [info ] [Thread-1 (]: 1 of 1 OK created sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [[32mSELECT 128[0m in 1.24s]
+[0m11:34:43.841153 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:34:43.844158 [debug] [MainThread]: On master: COMMIT
+[0m11:34:43.845157 [debug] [MainThread]: Using postgres connection "master"
+[0m11:34:43.846154 [debug] [MainThread]: On master: COMMIT
+[0m11:34:43.848152 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:34:43.888350 [debug] [MainThread]: SQL status: COMMIT in 0.041 seconds
+[0m11:34:43.888350 [debug] [MainThread]: On master: Close
+[0m11:34:43.888350 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:34:43.888350 [debug] [MainThread]: Connection 'list_postgres' was properly closed.
+[0m11:34:43.893418 [debug] [MainThread]: Connection 'list_postgres_public' was properly closed.
+[0m11:34:43.894649 [debug] [MainThread]: Connection 'model.enpal_assessment_project.rep_sales_funnel_monthly' was properly closed.
+[0m11:34:43.895664 [info ] [MainThread]: 
+[0m11:34:43.897647 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 2.49 seconds (2.49s).
+[0m11:34:43.898643 [debug] [MainThread]: Command end result
+[0m11:34:43.940642 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:34:43.944647 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:34:43.957656 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Users\eduar\Documents\dbt_enpal_assessment\target\run_results.json
+[0m11:34:43.958656 [info ] [MainThread]: 
+[0m11:34:43.961658 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:34:43.962656 [info ] [MainThread]: 
+[0m11:34:43.964651 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m11:34:43.967654 [debug] [MainThread]: Command `dbt run` succeeded at 11:34:43.967654 after 5.82 seconds
+[0m11:34:43.968656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000200691581F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020067C4EEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002006C7CEF50>]}
+[0m11:34:43.969644 [debug] [MainThread]: Flushing usage events
+[0m11:34:44.501685 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:35:29.921607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022163818160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165878400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165878220>]}
+
+
+============================== 11:35:29.930229 | 7423d745-c9cc-4295-8f73-a3eeb240d42f ==============================
+[0m11:35:29.930229 [info ] [MainThread]: Running with dbt=1.11.4
+[0m11:35:29.930229 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select int_pipedrive__funnel_events rep_sales_funnel_monthly', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment\\logs'}
+[0m11:35:30.305614 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165878190>]}
+[0m11:35:30.410473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022164F6A560>]}
+[0m11:35:30.412478 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m11:35:30.825070 [debug] [MainThread]: checksum: 092b177ba87eb6bb3c55954c38aa57900eebac336561eb9ee32218428aa81d43, vars: {}, profile: , target: , version: 1.11.4
+[0m11:35:31.448639 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:35:31.449636 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m11:35:31.450643 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:35:31.534113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165F2D930>]}
+[0m11:35:31.687112 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:35:31.691112 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:35:31.798468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165EF9F30>]}
+[0m11:35:31.799472 [info ] [MainThread]: Found 8 models, 1 seed, 6 sources, 464 macros
+[0m11:35:31.801467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165B18040>]}
+[0m11:35:31.804465 [info ] [MainThread]: 
+[0m11:35:31.807052 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:35:31.808049 [info ] [MainThread]: 
+[0m11:35:31.810047 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m11:35:31.818049 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres'
+[0m11:35:31.995525 [debug] [ThreadPool]: Using postgres connection "list_postgres"
+[0m11:35:31.995525 [debug] [ThreadPool]: On list_postgres: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:35:31.995525 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:35:32.096558 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.099 seconds
+[0m11:35:32.099555 [debug] [ThreadPool]: On list_postgres: Close
+[0m11:35:32.103560 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres_public'
+[0m11:35:32.117156 [debug] [ThreadPool]: Using postgres connection "list_postgres_public"
+[0m11:35:32.118154 [debug] [ThreadPool]: On list_postgres_public: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m11:35:32.118154 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:35:32.179727 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.061 seconds
+[0m11:35:32.181733 [debug] [ThreadPool]: On list_postgres_public: ROLLBACK
+[0m11:35:32.183731 [debug] [ThreadPool]: On list_postgres_public: Close
+[0m11:35:32.185734 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_postgres_public, now list_postgres_public_pipedrive_analytics)
+[0m11:35:32.192731 [debug] [ThreadPool]: Using postgres connection "list_postgres_public_pipedrive_analytics"
+[0m11:35:32.193732 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public_pipedrive_analytics"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_pipedrive_analytics'
+  
+[0m11:35:32.194729 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:35:32.257134 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.062 seconds
+[0m11:35:32.260134 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: ROLLBACK
+[0m11:35:32.262136 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: Close
+[0m11:35:32.276714 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:32.278713 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m11:35:32.279831 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:35:32.306307 [debug] [MainThread]: SQL status: SELECT 0 in 0.027 seconds
+[0m11:35:32.309311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165B40D00>]}
+[0m11:35:32.310911 [debug] [MainThread]: On master: ROLLBACK
+[0m11:35:32.313433 [debug] [MainThread]: On master: COMMIT
+[0m11:35:32.314435 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:32.315435 [debug] [MainThread]: On master: COMMIT
+[0m11:35:32.317437 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:32.318937 [debug] [MainThread]: On master: Close
+[0m11:35:32.326125 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.int_pipedrive__funnel_events
+[0m11:35:32.327655 [info ] [Thread-1 (]: 1 of 2 START sql table model public_pipedrive_analytics.int_pipedrive__funnel_events  [RUN]
+[0m11:35:32.329659 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.enpal_assessment_project.int_pipedrive__funnel_events'
+[0m11:35:32.330665 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.int_pipedrive__funnel_events
+[0m11:35:32.342973 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.344890 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.int_pipedrive__funnel_events
+[0m11:35:32.407282 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.456069 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.457067 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_pipedrive__funnel_events"} */
+
+  
+    
+
+  create  table "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with map as (
+    select
+        event_type,
+        event_key,
+        funnel_step,
+        funnel_step_order
+    from "postgres"."public"."pipedrive_funnel_step_map"
+),
+
+stage_events as (
+    select
+        se.deal_id,
+        se.entered_at,
+        'stage' as event_type,
+        cast(se.stage_id as text) as event_key
+    from "postgres"."public_pipedrive_analytics"."int_pipedrive__stage_entries" se
+),
+
+call_events as (
+    select
+        ce.deal_id,
+        ce.entered_at,
+        'activity' as event_type,
+        ce.activity_type_code as event_key
+    from "postgres"."public_pipedrive_analytics"."int_pipedrive__call_entries" ce
+),
+
+unioned as (
+    select * from stage_events
+    union all
+    select * from call_events
+),
+
+final as (
+    select
+        u.deal_id,
+        u.entered_at,
+        m.funnel_step,
+        m.funnel_step_order
+    from unioned u
+    join map m
+      on u.event_type = m.event_type
+     and u.event_key  = m.event_key
+)
+
+select *
+from final
+  );
+  
+[0m11:35:32.458071 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:35:32.868256 [debug] [Thread-1 (]: SQL status: SELECT 10019 in 0.410 seconds
+[0m11:35:32.884250 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.885251 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_pipedrive__funnel_events"} */
+alter table "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events" rename to "int_pipedrive__funnel_events__dbt_backup"
+[0m11:35:32.888263 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m11:35:32.895249 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.897251 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_pipedrive__funnel_events"} */
+alter table "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events__dbt_tmp" rename to "int_pipedrive__funnel_events"
+[0m11:35:32.899254 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m11:35:32.926250 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: COMMIT
+[0m11:35:32.928250 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:32.929250 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: COMMIT
+[0m11:35:32.999681 [debug] [Thread-1 (]: SQL status: COMMIT in 0.069 seconds
+[0m11:35:33.017679 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events__dbt_backup"
+[0m11:35:33.024679 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_pipedrive__funnel_events"
+[0m11:35:33.025678 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_pipedrive__funnel_events"} */
+drop table if exists "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events__dbt_backup" cascade
+[0m11:35:33.035017 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.009 seconds
+[0m11:35:33.040019 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_pipedrive__funnel_events: Close
+[0m11:35:33.046027 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221659763E0>]}
+[0m11:35:33.047025 [info ] [Thread-1 (]: 1 of 2 OK created sql table model public_pipedrive_analytics.int_pipedrive__funnel_events  [[32mSELECT 10019[0m in 0.71s]
+[0m11:35:33.051032 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.int_pipedrive__funnel_events
+[0m11:35:33.053024 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:35:33.054036 [info ] [Thread-1 (]: 2 of 2 START sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [RUN]
+[0m11:35:33.057030 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.int_pipedrive__funnel_events, now model.enpal_assessment_project.rep_sales_funnel_monthly)
+[0m11:35:33.058028 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:35:33.065027 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.067026 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:35:33.076027 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.079025 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.080031 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+
+  
+    
+
+  create  table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with events as (
+
+    select *
+    from "postgres"."public_pipedrive_analytics"."int_pipedrive__funnel_events"
+
+),
+
+monthly as (
+
+    select
+        date_trunc('month', entered_at)::date as month,
+        'deals_entered_funnel_step' as kpi_name,
+        funnel_step,
+        count(distinct deal_id) as deals_count
+    from events
+    group by 1,2,3
+
+)
+
+select *
+from monthly
+order by month, funnel_step
+  );
+  
+[0m11:35:33.082030 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:35:33.131692 [debug] [Thread-1 (]: SQL status: SELECT 128 in 0.050 seconds
+[0m11:35:33.140965 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.141982 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+alter table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly" rename to "rep_sales_funnel_monthly__dbt_backup"
+[0m11:35:33.144980 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m11:35:33.151985 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.152980 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+alter table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp" rename to "rep_sales_funnel_monthly"
+[0m11:35:33.154987 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:33.158050 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m11:35:33.158050 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.158050 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m11:35:33.161648 [debug] [Thread-1 (]: SQL status: COMMIT in 0.009 seconds
+[0m11:35:33.172380 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup"
+[0m11:35:33.172380 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m11:35:33.172380 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+drop table if exists "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup" cascade
+[0m11:35:33.207843 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.030 seconds
+[0m11:35:33.207843 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: Close
+[0m11:35:33.213463 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7423d745-c9cc-4295-8f73-a3eeb240d42f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165ED4100>]}
+[0m11:35:33.213463 [info ] [Thread-1 (]: 2 of 2 OK created sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [[32mSELECT 128[0m in 0.16s]
+[0m11:35:33.218049 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m11:35:33.218049 [debug] [MainThread]: On master: COMMIT
+[0m11:35:33.218049 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:33.218049 [debug] [MainThread]: On master: COMMIT
+[0m11:35:33.223699 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:35:33.320339 [debug] [MainThread]: SQL status: COMMIT in 0.097 seconds
+[0m11:35:33.321340 [debug] [MainThread]: On master: Close
+[0m11:35:33.322343 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:35:33.323344 [debug] [MainThread]: Connection 'list_postgres' was properly closed.
+[0m11:35:33.324343 [debug] [MainThread]: Connection 'list_postgres_public_pipedrive_analytics' was properly closed.
+[0m11:35:33.325340 [debug] [MainThread]: Connection 'model.enpal_assessment_project.rep_sales_funnel_monthly' was properly closed.
+[0m11:35:33.326343 [info ] [MainThread]: 
+[0m11:35:33.327340 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 1.52 seconds (1.52s).
+[0m11:35:33.330344 [debug] [MainThread]: Command end result
+[0m11:35:33.381539 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:35:33.386528 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:35:33.399532 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Users\eduar\Documents\dbt_enpal_assessment\target\run_results.json
+[0m11:35:33.400534 [info ] [MainThread]: 
+[0m11:35:33.401531 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:35:33.402534 [info ] [MainThread]: 
+[0m11:35:33.404534 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m11:35:33.406534 [debug] [MainThread]: Command `dbt run` succeeded at 11:35:33.406534 after 3.64 seconds
+[0m11:35:33.407537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022163818160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022165878190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002216387A140>]}
+[0m11:35:33.408539 [debug] [MainThread]: Flushing usage events
+[0m11:35:33.864403 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:37:56.779787 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267208B8190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026721944430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026721944250>]}
+
+
+============================== 11:37:56.793959 | 5cfabbbd-2bc3-4e18-883e-669efbf509d8 ==============================
+[0m11:37:56.793959 [info ] [MainThread]: Running with dbt=1.11.4
+[0m11:37:56.795968 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment', 'use_colors': 'True', 'invocation_command': 'dbt test', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment\\logs'}
+[0m11:37:57.101421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267219441C0>]}
+[0m11:37:57.190707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026721A11690>]}
+[0m11:37:57.201584 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m11:37:57.601016 [debug] [MainThread]: checksum: 092b177ba87eb6bb3c55954c38aa57900eebac336561eb9ee32218428aa81d43, vars: {}, profile: , target: , version: 1.11.4
+[0m11:37:57.920989 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m11:37:57.922059 [debug] [MainThread]: Partial parsing: added file: enpal_assessment_project://seeds\_seeds_tests.yml
+[0m11:37:58.425373 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026721B8F160>]}
+[0m11:37:58.618626 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:37:58.622622 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:37:58.734550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267221A6920>]}
+[0m11:37:58.734550 [info ] [MainThread]: Found 8 models, 1 seed, 3 data tests, 6 sources, 464 macros
+[0m11:37:58.734550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267221A58D0>]}
+[0m11:37:58.740688 [info ] [MainThread]: 
+[0m11:37:58.740688 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:37:58.746754 [info ] [MainThread]: 
+[0m11:37:58.748602 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m11:37:58.760918 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres_public_pipedrive_analytics'
+[0m11:37:58.875197 [debug] [ThreadPool]: Using postgres connection "list_postgres_public_pipedrive_analytics"
+[0m11:37:58.876194 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public_pipedrive_analytics"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_pipedrive_analytics'
+  
+[0m11:37:58.877197 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:37:59.003127 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.127 seconds
+[0m11:37:59.003127 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: ROLLBACK
+[0m11:37:59.003127 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: Close
+[0m11:37:59.003127 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_postgres_public_pipedrive_analytics, now list_postgres_public)
+[0m11:37:59.014539 [debug] [ThreadPool]: Using postgres connection "list_postgres_public"
+[0m11:37:59.014539 [debug] [ThreadPool]: On list_postgres_public: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m11:37:59.014539 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:37:59.059075 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.036 seconds
+[0m11:37:59.061073 [debug] [ThreadPool]: On list_postgres_public: ROLLBACK
+[0m11:37:59.063084 [debug] [ThreadPool]: On list_postgres_public: Close
+[0m11:37:59.077111 [debug] [MainThread]: Using postgres connection "master"
+[0m11:37:59.078110 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m11:37:59.079109 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:37:59.180958 [debug] [MainThread]: SQL status: SELECT 0 in 0.102 seconds
+[0m11:37:59.184947 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5cfabbbd-2bc3-4e18-883e-669efbf509d8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002671F4DE2F0>]}
+[0m11:37:59.186946 [debug] [MainThread]: On master: ROLLBACK
+[0m11:37:59.190091 [debug] [MainThread]: On master: COMMIT
+[0m11:37:59.191209 [debug] [MainThread]: Using postgres connection "master"
+[0m11:37:59.192158 [debug] [MainThread]: On master: COMMIT
+[0m11:37:59.194160 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m11:37:59.195160 [debug] [MainThread]: On master: Close
+[0m11:37:59.201167 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64
+[0m11:37:59.203164 [info ] [Thread-1 (]: 1 of 3 START test not_null_pipedrive_funnel_step_map_event_key ................. [RUN]
+[0m11:37:59.205224 [debug] [Thread-1 (]: Acquiring new postgres connection 'test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64'
+[0m11:37:59.206756 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64
+[0m11:37:59.234541 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64"
+[0m11:37:59.234541 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64
+[0m11:37:59.265645 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64"
+[0m11:37:59.310644 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64"
+[0m11:37:59.313230 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_key
+from "postgres"."public"."pipedrive_funnel_step_map"
+where event_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:59.315231 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:37:59.345006 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.030 seconds
+[0m11:37:59.351825 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64: ROLLBACK
+[0m11:37:59.353824 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64: Close
+[0m11:37:59.355830 [info ] [Thread-1 (]: 1 of 3 PASS not_null_pipedrive_funnel_step_map_event_key ....................... [[32mPASS[0m in 0.15s]
+[0m11:37:59.357825 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64
+[0m11:37:59.360424 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9
+[0m11:37:59.361426 [info ] [Thread-1 (]: 2 of 3 START test not_null_pipedrive_funnel_step_map_event_type ................ [RUN]
+[0m11:37:59.363423 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_key.0f78bfaa64, now test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9)
+[0m11:37:59.364430 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9
+[0m11:37:59.372422 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9"
+[0m11:37:59.374657 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9
+[0m11:37:59.384204 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9"
+[0m11:37:59.386207 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9"
+[0m11:37:59.387205 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_type
+from "postgres"."public"."pipedrive_funnel_step_map"
+where event_type is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:59.388202 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:59.493391 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.104 seconds
+[0m11:37:59.495000 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9: ROLLBACK
+[0m11:37:59.495000 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9: Close
+[0m11:37:59.495000 [info ] [Thread-1 (]: 2 of 3 PASS not_null_pipedrive_funnel_step_map_event_type ...................... [[32mPASS[0m in 0.13s]
+[0m11:37:59.501087 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9
+[0m11:37:59.501087 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5
+[0m11:37:59.501087 [info ] [Thread-1 (]: 3 of 3 START test not_null_pipedrive_funnel_step_map_funnel_step ............... [RUN]
+[0m11:37:59.501087 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_event_type.17bd7fa8f9, now test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5)
+[0m11:37:59.501087 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5
+[0m11:37:59.518458 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5"
+[0m11:37:59.519664 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5
+[0m11:37:59.526415 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5"
+[0m11:37:59.527481 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5"
+[0m11:37:59.527481 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5: /* {"app": "dbt", "dbt_version": "1.11.4", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select funnel_step
+from "postgres"."public"."pipedrive_funnel_step_map"
+where funnel_step is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:37:59.532092 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:37:59.581175 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.050 seconds
+[0m11:37:59.585170 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5: ROLLBACK
+[0m11:37:59.587173 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5: Close
+[0m11:37:59.589171 [info ] [Thread-1 (]: 3 of 3 PASS not_null_pipedrive_funnel_step_map_funnel_step ..................... [[32mPASS[0m in 0.09s]
+[0m11:37:59.591200 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5
+[0m11:37:59.594168 [debug] [MainThread]: On master: COMMIT
+[0m11:37:59.596199 [debug] [MainThread]: Using postgres connection "master"
+[0m11:37:59.596199 [debug] [MainThread]: On master: COMMIT
+[0m11:37:59.597197 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:37:59.629162 [debug] [MainThread]: SQL status: COMMIT in 0.032 seconds
+[0m11:37:59.631159 [debug] [MainThread]: On master: Close
+[0m11:37:59.632163 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:37:59.634185 [debug] [MainThread]: Connection 'list_postgres_public' was properly closed.
+[0m11:37:59.635179 [debug] [MainThread]: Connection 'test.enpal_assessment_project.not_null_pipedrive_funnel_step_map_funnel_step.aff010e3f5' was properly closed.
+[0m11:37:59.636173 [info ] [MainThread]: 
+[0m11:37:59.638160 [info ] [MainThread]: Finished running 3 data tests in 0 hours 0 minutes and 0.89 seconds (0.89s).
+[0m11:37:59.642761 [debug] [MainThread]: Command end result
+[0m11:37:59.686025 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\manifest.json
+[0m11:37:59.690670 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Users\eduar\Documents\dbt_enpal_assessment\target\semantic_manifest.json
+[0m11:37:59.703721 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Users\eduar\Documents\dbt_enpal_assessment\target\run_results.json
+[0m11:37:59.704273 [info ] [MainThread]: 
+[0m11:37:59.706261 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:37:59.707264 [info ] [MainThread]: 
+[0m11:37:59.708263 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m11:37:59.711263 [debug] [MainThread]: Command `dbt test` succeeded at 11:37:59.711263 after 3.07 seconds
+[0m11:37:59.712258 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000267208B8190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026720973D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002671F4855A0>]}
+[0m11:37:59.713259 [debug] [MainThread]: Flushing usage events
+[0m11:38:00.193704 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:52:30.931421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CD658190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CF6B92D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CF6B90F0>]}
+
+
+============================== 11:52:31.002350 | ed62248a-6ec5-4616-ab19-3799b4ad0c4e ==============================
+[0m11:52:31.002350 [info ] [MainThread]: Running with dbt=1.11.4
+[0m11:52:31.013713 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'D:\\Users\\eduar\\Documents\\dbt_enpal_assessment\\logs'}
+[0m11:52:31.755163 [info ] [MainThread]: dbt version: 1.11.4
+[0m11:52:31.756172 [info ] [MainThread]: python version: 3.10.4
+[0m11:52:31.758166 [info ] [MainThread]: python path: D:\Users\eduar\Documents\dbt_enpal_assessment\.venv\Scripts\python.exe
+[0m11:52:31.759162 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m11:52:32.282313 [info ] [MainThread]: Using profiles dir at D:\Users\eduar\Documents\dbt_enpal_assessment
+[0m11:52:32.283317 [info ] [MainThread]: Using profiles.yml file at D:\Users\eduar\Documents\dbt_enpal_assessment\profiles.yml
+[0m11:52:32.285314 [info ] [MainThread]: Using dbt_project.yml file at D:\Users\eduar\Documents\dbt_enpal_assessment\dbt_project.yml
+[0m11:52:32.287313 [info ] [MainThread]: adapter type: postgres
+[0m11:52:32.289318 [info ] [MainThread]: adapter version: 1.10.0
+[0m11:52:32.477126 [info ] [MainThread]: Configuration:
+[0m11:52:32.478585 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:52:32.479381 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:52:32.479381 [info ] [MainThread]: Required dependencies:
+[0m11:52:32.479381 [debug] [MainThread]: Executing "git --help"
+[0m11:52:32.654514 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:52:32.654514 [debug] [MainThread]: STDERR: "b''"
+[0m11:52:32.654514 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:52:32.663038 [info ] [MainThread]: Connection:
+[0m11:52:32.663038 [info ] [MainThread]:   host: localhost
+[0m11:52:32.663038 [info ] [MainThread]:   port: 5432
+[0m11:52:32.663038 [info ] [MainThread]:   user: admin
+[0m11:52:32.669955 [info ] [MainThread]:   database: postgres
+[0m11:52:32.671958 [info ] [MainThread]:   schema: public
+[0m11:52:32.673043 [info ] [MainThread]:   connect_timeout: 10
+[0m11:52:32.673952 [info ] [MainThread]:   role: None
+[0m11:52:32.675018 [info ] [MainThread]:   search_path: None
+[0m11:52:32.675018 [info ] [MainThread]:   keepalives_idle: 0
+[0m11:52:32.679628 [info ] [MainThread]:   sslmode: None
+[0m11:52:32.680655 [info ] [MainThread]:   sslcert: None
+[0m11:52:32.682625 [info ] [MainThread]:   sslkey: None
+[0m11:52:32.683344 [info ] [MainThread]:   sslrootcert: None
+[0m11:52:32.683344 [info ] [MainThread]:   application_name: dbt
+[0m11:52:32.686465 [info ] [MainThread]:   retries: 1
+[0m11:52:32.688462 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m11:52:33.773087 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m11:52:34.102039 [debug] [MainThread]: Using postgres connection "debug"
+[0m11:52:34.103037 [debug] [MainThread]: On debug: select 1 as id
+[0m11:52:34.104037 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:52:34.330262 [debug] [MainThread]: SQL status: SELECT 1 in 0.226 seconds
+[0m11:52:34.332257 [debug] [MainThread]: On debug: Close
+[0m11:52:34.333259 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:52:34.335261 [info ] [MainThread]: [32mAll checks passed![0m
+[0m11:52:34.338262 [debug] [MainThread]: Command `dbt debug` succeeded at 11:52:34.338262 after 3.65 seconds
+[0m11:52:34.340265 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:52:34.341259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CD658190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CF7FAC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D7CF908640>]}
+[0m11:52:34.342926 [debug] [MainThread]: Flushing usage events
+[0m11:52:34.934754 [debug] [MainThread]: An error was encountered while trying to flush usage events

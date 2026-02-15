@@ -1,0 +1,11 @@
+version: 2
+
+seeds:
+  - name: pipedrive_funnel_step_map
+    columns:
+      - name: event_type
+        tests: [not_null]
+      - name: event_key
+        tests: [not_null]
+      - name: funnel_step
+        tests: [not_null]

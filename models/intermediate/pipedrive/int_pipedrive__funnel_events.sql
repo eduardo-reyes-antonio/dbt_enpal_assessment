@@ -1,46 +1,47 @@
-with stage_events as (
+with map as (
+    select
+        event_type,
+        event_key,
+        funnel_step,
+        funnel_step_order
+    from {{ ref('pipedrive_funnel_step_map') }}
+),
 
+stage_events as (
     select
         se.deal_id,
         se.entered_at,
-        case s.stage_id
-            when 1 then 'Step 1: Lead Generation'
-            when 2 then 'Step 2: Qualified Lead'
-            when 3 then 'Step 3: Needs Assessment'
-            when 4 then 'Step 4: Proposal/Quote Preparation'
-            when 5 then 'Step 5: Negotiation'
-            when 6 then 'Step 6: Closing'
-            when 7 then 'Step 7: Implementation/Onboarding'
-            when 8 then 'Step 8: Follow-up/Customer Success'
-            when 9 then 'Step 9: Renewal/Expansion'
-        end as funnel_step
+        'stage' as event_type,
+        cast(se.stage_id as text) as event_key
     from {{ ref('int_pipedrive__stage_entries') }} se
-    join {{ ref('stg_pipedrive__stages') }} s
-      on se.stage_id = s.stage_id
-
 ),
 
 call_events as (
-
     select
-        deal_id,
-        entered_at,
-        case activity_type_code
-            when 'meeting' then 'Step 2.1: Sales Call 1'
-            when 'sc_2'    then 'Step 3.1: Sales Call 2'
-        end as funnel_step
-    from {{ ref('int_pipedrive__call_entries') }}
-
+        ce.deal_id,
+        ce.entered_at,
+        'activity' as event_type,
+        ce.activity_type_code as event_key
+    from {{ ref('int_pipedrive__call_entries') }} ce
 ),
 
 unioned as (
-
     select * from stage_events
     union all
     select * from call_events
+),
 
+final as (
+    select
+        u.deal_id,
+        u.entered_at,
+        m.funnel_step,
+        m.funnel_step_order
+    from unioned u
+    join map m
+      on u.event_type = m.event_type
+     and u.event_key  = m.event_key
 )
 
 select *
-from unioned
-where funnel_step is not null
+from final
