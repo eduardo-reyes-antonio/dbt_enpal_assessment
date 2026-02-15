@@ -1,0 +1,11 @@
+# Python virtual env
+.venv/
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# misc
+*.log
+.DS_Store
