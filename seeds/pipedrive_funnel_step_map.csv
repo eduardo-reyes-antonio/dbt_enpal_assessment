@@ -1,0 +1,12 @@
+event_type,event_key,funnel_step,funnel_step_order
+stage,1,Step 1: Lead Generation,1
+stage,2,Step 2: Qualified Lead,2
+activity,meeting,Step 2.1: Sales Call 1,2.1
+stage,3,Step 3: Needs Assessment,3
+activity,sc_2,Step 3.1: Sales Call 2,3.1
+stage,4,Step 4: Proposal/Quote Preparation,4
+stage,5,Step 5: Negotiation,5
+stage,6,Step 6: Closing,6
+stage,7,Step 7: Implementation/Onboarding,7
+stage,8,Step 8: Follow-up/Customer Success,8
+stage,9,Step 9: Renewal/Expansion,9
